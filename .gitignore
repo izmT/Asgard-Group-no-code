@@ -1,0 +1,20 @@
+# env secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# conda / venv
+.venv/
+.env*/
+
+# reports
+reports/*.pdf
+
+# tests cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
